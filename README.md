@@ -1,4 +1,4 @@
-# Gestão RH · IMBAT
+
 
 Sistema web do RH da IMBAT, ligado ao projeto Supabase **imbat-rh**.
 
